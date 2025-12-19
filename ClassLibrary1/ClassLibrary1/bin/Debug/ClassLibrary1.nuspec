@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package>
+  <metadata>
+    <id>ClassLibrary1</id>
+    <version>1.0.0</version>
+    <authors>Твоё_Имя</authors>
+    <owners>Твоё_Имя</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>Пример библиотеки с public и internal классами</description>
+    <tags>Example NuGet</tags>
+  </metadata>
+<files>
+    <file src="ClassLibrary1.dll" target="lib\net48" />
+</files>
+
+</package>

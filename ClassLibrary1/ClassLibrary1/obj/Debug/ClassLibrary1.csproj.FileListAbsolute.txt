@@ -1,0 +1,6 @@
+F:\College\ИСПРО\ClassLibrary1\ClassLibrary1\bin\Debug\ClassLibrary1.dll
+F:\College\ИСПРО\ClassLibrary1\ClassLibrary1\bin\Debug\ClassLibrary1.pdb
+F:\College\ИСПРО\ClassLibrary1\ClassLibrary1\obj\Debug\ClassLibrary1.csproj.AssemblyReference.cache
+F:\College\ИСПРО\ClassLibrary1\ClassLibrary1\obj\Debug\ClassLibrary1.csproj.CoreCompileInputs.cache
+F:\College\ИСПРО\ClassLibrary1\ClassLibrary1\obj\Debug\ClassLibrary1.dll
+F:\College\ИСПРО\ClassLibrary1\ClassLibrary1\obj\Debug\ClassLibrary1.pdb
